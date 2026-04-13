@@ -48,3 +48,9 @@ htmlcov/
 *.sqlite3
 backend/uploads/
 backend/runtime/
+# Runtime/demo artifacts
+backend/data/*.db
+backend/test_*.db
+backend/data/uploads/
+frontend/test-results/
+
