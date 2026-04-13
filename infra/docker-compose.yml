@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  backend:
+    image: python:3.11-slim
+    working_dir: /app/backend
+    command: bash -lc "pip install -r requirements.txt && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    volumes:
+      - ../backend:/app/backend
+    ports:
+      - "8000:8000"
+    environment:
+      RESPIRASCAN_DATABASE_URL: sqlite:///./data/respirascan.db
+      RESPIRASCAN_FRONTEND_ORIGIN: http://localhost:3000
+
+  frontend:
+    image: node:18
+    working_dir: /app/frontend
+    command: bash -lc "npm install && npm run dev"
+    volumes:
+      - ../frontend:/app/frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:8000/api

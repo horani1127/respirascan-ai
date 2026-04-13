@@ -1,0 +1,25 @@
+{
+  "enabled_modalities": [
+    "image",
+    "audio",
+    "text"
+  ],
+  "disease_labels": [
+    "pneumonia",
+    "tuberculosis",
+    "asthma exacerbation",
+    "COPD exacerbation",
+    "bronchitis",
+    "pleural effusion",
+    "pulmonary edema",
+    "normal / no strong abnormality detected",
+    "insufficient evidence"
+  ],
+  "disclaimer_text": "RespiraScan AI is a screening and clinical decision-support assistant only. It does not confirm a diagnosis, cannot replace clinician judgment, and any urgent or worsening symptoms require immediate medical review.",
+  "clinic_branding": "RespiraScan AI",
+  "triage_thresholds": {
+    "moderate": 0.45,
+    "high": 0.65,
+    "emergency": 0.85
+  }
+}

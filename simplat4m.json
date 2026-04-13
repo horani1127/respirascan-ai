@@ -1,0 +1,8 @@
+{
+  "slug": "respirascan-ai",
+  "displayName": "RespiraScan AI",
+  "description": "Respiratory triage and clinical screening workspace for multimodal case assessment.",
+  "launchUrl": "https://respirascan-ai.simplat4m.com",
+  "visible": true,
+  "category": "Healthcare"
+}
